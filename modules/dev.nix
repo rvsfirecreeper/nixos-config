@@ -7,7 +7,9 @@
       home.packages = with pkgs; [
         rustup
         claude-code
+        llama-cpp-vulkan
         gcc
+        nixd
         godot
         zed-editor
         nil

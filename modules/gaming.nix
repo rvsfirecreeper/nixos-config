@@ -10,7 +10,6 @@
         jdk25 # needed for block game
         lutris
         prismlauncher
-        owmods-gui
       ];
       home.file.".local/share/Steam".source = config.lib.file.mkOutOfStoreSymlink /games/Steam;
     };
