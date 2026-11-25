@@ -9,7 +9,9 @@
         winetricks
         jdk25 # needed for block game
         lutris
-        prismlauncher
+        (prismlauncher.override {
+          additionalLibs = [ glfw3-minecraft];
+        })
       ];
       home.file.".local/share/Steam".source = config.lib.file.mkOutOfStoreSymlink /games/Steam;
     };
