@@ -19,6 +19,7 @@
         bitwarden-desktop
         en-croissant
         mullvad-browser # alternate browser for less private sites
+        davinci-resolve
       ];
     };
 }

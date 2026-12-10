@@ -7,6 +7,7 @@ let
     "steam-unwrapped"
     "steam-run"
     "claude-code"
+    "davinci-resolve"
   ];
   unfreePredicate = pkg: builtins.elem (lib.getName pkg) allowedUnfree;
 in
