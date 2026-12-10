@@ -10,7 +10,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     dots = {
-      url = "/home/ragef/dots";
+      url = "github:rvsfirecreeper/dots";
     };
   };
 
