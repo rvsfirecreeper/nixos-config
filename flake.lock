@@ -6,11 +6,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796946725,
-        "narHash": "sha256-/ftSPsnI7/GrJkMltIKqEM18smksr17kf/R5Chz9CMM=",
+        "lastModified": 1797630567,
+        "narHash": "sha256-IyRA2ATVUIxgzsA2McubhpN9y7r8MhgOmv5THxznOQI=",
         "owner": "rvsfirecreeper",
         "repo": "dots",
-        "rev": "6e6d50a8fb9739ab249f394c1e95bd5a42834580",
+        "rev": "f5a81849f2f26b1c2a181faac442cc0f19674295",
         "type": "github"
       },
       "original": {
