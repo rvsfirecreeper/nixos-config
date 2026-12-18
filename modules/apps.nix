@@ -13,6 +13,7 @@
     {
       home.packages = with pkgs; [
         librewolf
+        sunshine
         ncdu
         syncthing
         ente-auth
