@@ -15,5 +15,23 @@
       users.users.ragef.extraGroups = [ "uinput" ];
 
       environment.systemPackages = [ pkgs.kanata ];
+
+      # Plain systemd unit (not services.kanata): the config stays a live,
+      # editable file in ~/dots rather than being copied into the nix store.
+      # The binary is referenced by store path, so the unit always matches
+      # the installed package.
+      systemd.services.kanata = {
+        description = "Kanata keyboard remapper";
+        wantedBy = [ "multi-user.target" ];
+        serviceConfig = {
+          ExecStart = "${pkgs.kanata}/bin/kanata --cfg /home/ragef/dots/utils/kanata/kanata.kbd";
+          Restart = "on-failure";
+          RestartSec = 2;
+          SupplementaryGroups = [
+            "input"
+            "uinput"
+          ];
+        };
+      };
     };
 }
